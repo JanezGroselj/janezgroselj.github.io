@@ -1,188 +1,196 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Janez Grošelj</title>
-    <link rel="icon" type="image/png" href="favicon.png"> <!-- Assumes favicon is in the root folder -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Janez Grošelj — Light &amp; Sound Installations</title>
+  <meta
+    name="description"
+    content="Large-scale outdoor light and sound installations by artist and architect Janez Grošelj. Exhibited at Vivid Sydney, Noor Riyadh, BLINK Cincinnati, i Light Singapore, and Allt ljus på Uppsala."
+  />
+  <link rel="canonical" href="https://janezgroselj.com/" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;600&display=swap" rel="stylesheet">
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Janez Grošelj — Light &amp; Sound Installations" />
+  <meta
+    property="og:description"
+    content="Large-scale outdoor light and sound installations by Janez Grošelj — exhibited at Vivid Sydney, Noor Riyadh, BLINK Cincinnati, i Light Singapore &amp; Allt ljus på Uppsala."
+  />
+  <meta property="og:url" content="https://janezgroselj.com/" />
+  <meta property="og:image" content="https://janezgroselj.com/images/janez-groselj-portrait.jpg" />
 
-    <style>
-        /* --- Basic Reset & Dark Mode Theme --- */
-        :root {
-            --background-color: #111111;
-            --text-color: #e0e0e0;
-            --primary-color: #ffffff;
-            --secondary-color: #888888;
-            --hover-color: #00adee; /* A touch of color from your Luminarium site */
-        }
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
 
-        body {
-            margin: 0;
-            padding: 0;
-            background-color: var(--background-color);
-            color: var(--text-color);
-            font-family: 'Figtree', sans-serif;
-            font-weight: 300;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: space-between;
-            min-height: 100vh;
-            text-align: center;
-        }
-
-        /* --- Header & Intro --- */
-        .header {
-            padding: 4rem 2rem 2rem 2rem;
-        }
-
-        h1 {
-            font-size: clamp(1.5rem, 4vw, 2.5rem);
-            font-weight: 600;
-            color: var(--primary-color);
-            margin: 0 0 0.5rem 0;
-        }
-
-        .intro {
-            font-size: clamp(1rem, 2.5vw, 1.25rem);
-            color: var(--secondary-color);
-            max-width: 600px;
-            margin: 0 auto;
-        }
-
-        /* --- Project Blocks --- */
-        .projects-container {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            gap: 2rem;
-            padding: 2rem;
-            flex-wrap: wrap; /* Allows blocks to stack on smaller screens */
-            width: 100%;
-            max-width: 1400px;
-            box-sizing: border-box;
-        }
-
-        .project-card {
-            display: block;
-            width: 100%;
-            max-width: 600px;
-            text-decoration: none;
-            color: var(--primary-color);
-            border-radius: 12px;
-            overflow: hidden;
-            position: relative;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-            border: 1px solid #222;
-        }
-
-        .project-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
-        }
-
-        .project-preview {
-            position: relative;
-        }
-
-        .project-preview img {
-            width: 100%;
-            height: auto;
-            display: block;
-            transition: opacity 0.3s ease;
-        }
-        
-        .project-card:hover .project-preview img {
-            opacity: 0.8;
-        }
-
-        .project-title {
-            padding: 1.5rem;
-            background-color: rgba(17, 17, 17, 0.8); /* Slightly transparent background */
-            backdrop-filter: blur(5px);
-            font-size: 1.25rem;
-            font-weight: 400;
-            border-top: 1px solid #222;
-        }
-        
-        .project-title span {
-            font-weight: 600;
-            display: block;
-            margin-bottom: 0.25rem;
-        }
-        
-        .project-title .arrow {
-            display: inline-block;
-            transition: transform 0.3s ease;
-        }
-
-        .project-card:hover .arrow {
-            transform: translateX(5px);
-            color: var(--hover-color);
-        }
-
-        /* --- Footer --- */
-        footer {
-            padding: 2rem;
-            font-size: 0.9rem;
-            color: var(--secondary-color);
-        }
-
-        footer a {
-            color: var(--text-color);
-            text-decoration: none;
-            margin: 0 1rem;
-            transition: color 0.3s ease;
-        }
-
-        footer a:hover {
-            color: var(--hover-color);
-        }
-
-    </style>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Janez Grošelj",
+      "url": "https://janezgroselj.com",
+      "email": "mailto:janez@janezgroselj.com",
+      "jobTitle": "Light Artist & Architect",
+      "description": "Slovenian light artist and architect creating large-scale outdoor light and sound installations exhibited at international light festivals."
+    }
+  </script>
 </head>
 <body>
+  <header class="site-header">
+    <a href="/" class="site-brand">Janez Grošelj</a>
+    <nav class="site-nav" aria-label="Primary">
+      <a href="/about/">About</a>
+    </nav>
+  </header>
 
-    <header class="header">
-        <h1>Janez Grošelj</h1>
-        <p class="intro">Artist & Architect.</p>
-    </header>
+  <main class="home-main">
+    <!-- Screen 1: Full-screen Compilation Reel & Credibility Strip -->
+    <section class="panel panel--hero" aria-label="Introduction">
+      <div class="panel-media panel-media--ambient-1">
+        <div class="panel-video-frame">
+          <iframe
+            src="https://iframe.mediadelivery.net/embed/396477/ce12c1e6-df50-4d90-9776-d12769a853f6?autoplay=true&loop=true&muted=true&preload=true&responsive=false&playsinline=true"
+            title="Janez Grošelj — Light Installations Showreel"
+            allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+      <div class="panel-scrim"></div>
 
-    <main class="projects-container">
-        <!-- Luminarium Project Block -->
-        <a href="https://luminarium.cc" target="_blank" class="project-card">
-            <div class="project-preview">
-                <!-- IMPORTANT: Create an 'images' folder and place your screenshot named 'luminarium-preview.jpg' inside it. -->
-                <img src="images/luminarium-preview.png" alt="Preview of the Luminarium website">
-            </div>
-            <div class="project-title">
-                <span>L U M I N A R I U M</span>
-                Artworks in Light & Space <span class="arrow">→</span>
-            </div>
+      <div class="panel-content">
+        <h1 class="hero-statement">
+          Large-scale outdoor light &amp; sound installations by Janez Grošelj.
+        </h1>
+        <p class="hero-credits">
+          Exhibited at Vivid Sydney &middot; Noor Riyadh &middot; BLINK Cincinnati &middot; i Light Singapore &middot; Allt ljus på Uppsala
+        </p>
+      </div>
+
+      <a href="#alchemy-of-atmospheres" class="scroll-cue" aria-label="Scroll to installations">
+        <span>Works</span>
+        <span class="scroll-cue-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- Screen 2: #1 Anchor Work — Alchemy of Atmospheres -->
+    <section id="alchemy-of-atmospheres" class="panel" aria-label="Alchemy of Atmospheres">
+      <div class="panel-media panel-media--ambient-1">
+        <div class="panel-video-frame">
+          <iframe
+            data-src="https://iframe.mediadelivery.net/embed/396477/b81ed263-4a6d-4f00-8853-ffe623bb6cfa?autoplay=true&loop=true&muted=true&preload=true&responsive=false&playsinline=true"
+            title="Alchemy of Atmospheres background video"
+            allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+      <div class="panel-scrim"></div>
+
+      <div class="panel-content">
+        <a href="/alchemy-of-atmospheres/" class="work-link reveal">
+          <p class="work-festivals">Vivid Sydney &middot; Noor Riyadh &middot; BLINK Cincinnati &middot; i Light Singapore</p>
+          <h2 class="work-title">Alchemy of Atmospheres</h2>
+          <p class="work-excerpt">
+            An atmospheric light and sound field channeling the raw energy of natural phenomena — from lightning discharges to planetary turbulence — into public space.
+          </p>
+          <span class="work-cta">Explore artwork <span aria-hidden="true">&rarr;</span></span>
         </a>
+      </div>
+    </section>
 
-        <!-- Tempomat Project Block -->
-        <a href="https://tempomat.watch" target="_blank" class="project-card">
-            <div class="project-preview">
-                <!-- IMPORTANT: Create an 'images' folder and place your screenshot named 'tempomat-preview.jpg' inside it. -->
-                <img src="images/tempomat-preview.png" alt="Preview of the Tempomat website">
-            </div>
-            <div class="project-title">
-                <span>TEMPOMAT</span>
-                A Horological Experiment <span class="arrow">→</span>
-            </div>
+    <!-- Screen 3: #2 Anchor Work — Waking the Forest -->
+    <section id="waking-the-forest" class="panel" aria-label="Waking the Forest">
+      <div class="panel-media panel-media--ambient-2">
+        <!-- TODO: Add Waking the Forest Bunny CDN background video iframe inside .panel-video-frame -->
+      </div>
+      <div class="panel-scrim"></div>
+
+      <div class="panel-content">
+        <a href="/waking-the-forest/" class="work-link reveal">
+          <p class="work-festivals">Allt ljus på Uppsala</p>
+          <h2 class="work-title">Waking the Forest</h2>
+          <p class="work-excerpt">
+            A site-responsive nocturnal light and sound installation illuminating the quiet dialogue between living woodland ecosystems and human presence.
+          </p>
+          <span class="work-cta">Explore artwork <span aria-hidden="true">&rarr;</span></span>
         </a>
-    </main>
+      </div>
+    </section>
 
-    <footer>
-        <a href="mailto:studio@janezgroselj.com">studio@janezgroselj.com</a>
-        <span>&bull;</span>
-        <a href="https://janezgroselj.com/about">About</a>
-    </footer>
+    <!-- Screen 4: White Noise -->
+    <section id="white-noise" class="panel" aria-label="White Noise">
+      <div class="panel-media panel-media--ambient-3">
+        <div class="panel-video-frame">
+          <iframe
+            data-src="https://iframe.mediadelivery.net/embed/396477/0f616844-ec87-4f44-925e-95f59af03b15?autoplay=true&loop=true&muted=true&preload=true&responsive=false&playsinline=true"
+            title="White Noise background video"
+            allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+      <div class="panel-scrim"></div>
 
+      <div class="panel-content">
+        <a href="/white-noise/" class="work-link reveal">
+          <p class="work-festivals">Light &amp; Sound Installation</p>
+          <h2 class="work-title">White Noise</h2>
+          <p class="work-excerpt">
+            Entangled cocoons of light projecting white noise into the surrounding space — a spatial analogy for the continuous information static of the modern world.
+          </p>
+          <span class="work-cta">Explore artwork <span aria-hidden="true">&rarr;</span></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Screen 5: Fireflies -->
+    <section id="fireflies" class="panel" aria-label="Fireflies">
+      <div class="panel-media panel-media--ambient-4">
+        <!-- TODO: Add Fireflies Bunny CDN background video iframe inside .panel-video-frame -->
+      </div>
+      <div class="panel-scrim"></div>
+
+      <div class="panel-content">
+        <a href="/fireflies/" class="work-link reveal">
+          <p class="work-festivals">Outdoor Light Installation</p>
+          <h2 class="work-title">Fireflies</h2>
+          <p class="work-excerpt">
+            A delicate field of pulsing light points drifting through darkness, evoking the fleeting bioluminescence of summer nights and collective rhythms in nature.
+          </p>
+          <span class="work-cta">Explore artwork <span aria-hidden="true">&rarr;</span></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Archive / Other Works Link Band -->
+    <section class="archive-band" aria-label="Other works">
+      <div class="archive-band-inner reveal">
+        <div>
+          <p class="archive-kicker">Archive</p>
+          <h2 class="archive-heading">Other Artworks</h2>
+          <p class="archive-sub">
+            Additional light installations including The Wavescope, Drops from the Light Painter’s Brush, and Cosmic Attraction.
+          </p>
+        </div>
+        <a href="/other/" class="btn">View other artworks <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>&copy; 2026 Janez Grošelj</span>
+      <div class="footer-links">
+        <a href="mailto:janez@janezgroselj.com">janez@janezgroselj.com</a>
+        <a href="/other/">Other Works</a>
+        <a href="/about/">About</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/assets/js/main.js" defer></script>
 </body>
 </html>
