@@ -551,68 +551,7 @@ img {
 }
 
 /* --------------------------------------------------------------------------
-   Option 1: Full-Width Architectural Grid (.page-main--wide)
-   -------------------------------------------------------------------------- */
-
-.page-main--wide {
-  max-width: 1840px;
-}
-
-.page-main--wide .page-header--split {
-  display: grid;
-  grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.9fr);
-  gap: 1.5rem clamp(2rem, 5vw, 5rem);
-  align-items: end;
-  margin-bottom: clamp(2rem, 4vw, 3.25rem);
-}
-
-.page-main--wide .page-header--split .page-title {
-  font-size: clamp(2.25rem, 5vw, 4.4rem);
-}
-
-.page-main--wide .page-header--split .page-subtitle {
-  margin: 0;
-  max-width: none;
-  font-size: clamp(1rem, 1.25vw, 1.15rem);
-}
-
-.page-main--wide .featured-video {
-  max-height: 82vh;
-  margin-bottom: clamp(3rem, 6vw, 5rem);
-}
-
-.editorial-split {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: clamp(2.5rem, 6vw, 6.5rem);
-  align-items: start;
-  padding-top: clamp(2rem, 4vw, 3rem);
-  border-top: 1px solid var(--border);
-  margin-bottom: clamp(3.5rem, 7vw, 6rem);
-}
-
-.editorial-split .prose {
-  max-width: 62ch;
-  margin-bottom: 0;
-}
-
-.editorial-split .specs-section {
-  padding-top: 0;
-  border-top: 0;
-  margin-bottom: 0;
-}
-
-.editorial-split .specs-grid {
-  margin-bottom: 0;
-}
-
-.editorial-split .spec-row {
-  grid-template-columns: 165px minmax(0, 1fr);
-  gap: 0.75rem 1.5rem;
-}
-
-/* --------------------------------------------------------------------------
-   Option 2: Sticky Info Column + Visual Stream (.page-main--split)
+   Artwork Split Layout: Sticky Info Column + Visual Stream (.page-main--split)
    -------------------------------------------------------------------------- */
 
 .page-main--split {
