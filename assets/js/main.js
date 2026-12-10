@@ -18,12 +18,10 @@
   //    Desktop: Bunny adaptive HLS iframe (up to 4K, pre-mounted ahead of scroll)
   //    Mobile:  Native HTML5 <video> MP4 with single-active-decoder play/pause
   const mediaPanels = Array.from(document.querySelectorAll('.panel-media[data-video-id]'));
-  const prefersReducedMotion =
-    window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const isMobile =
     window.matchMedia && window.matchMedia('(max-width: 900px), (pointer: coarse)').matches;
 
-  if (mediaPanels.length > 0 && !prefersReducedMotion) {
+  if (mediaPanels.length > 0) {
     if (!isMobile) {
       // --- DESKTOP: Adaptive 4K Bunny Stream iframes ---
       const mountDesktopIframe = (container) => {
